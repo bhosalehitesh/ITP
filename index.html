@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HtmlCssMiniProject</title>
+  <meta name="description" content="A cozy boutique hotel located in the beautiful city of Bergen, Norway. Steps away from the famous Bryggen wharf.">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header-inner">
+
+      <a href="#" class="logo-text">Bergen Harbour Hotel</a>
+
+        <button class="menu-btn" id="menuBtn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      <nav class="main-nav" id="mainNav">
+          <a href="#home" class="nav-item current">Home</a>
+          <a href="#about" class="nav-item">The Hotel</a>
+          <a href="#rooms" class="nav-item">Rooms</a>
+          <a href="#dining" class="nav-item">Dining</a>
+          <a href="#contact" class="nav-item">Contact</a>
+        <a href="#contact" class="book-btn">Book Now</a>
+      </nav>
+
+    </div>
+</header>
+
+
+<!-- ===================== HERO SECTION ===================== -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+
+    <div class="hero-text">
+
+        <div class="rating-box">
+          <span class="stars-row">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+          <p>Rated 4.4 on Google Reviews</p>
+      </div>
+
+        <h1>
+          <span class="thin-text">Sleep well in</span><br>
+            the Heart of Bergen
+        </h1>
+
+      <div class="hero-btns">
+          <a href="#rooms" class="btn-primary">Explore Rooms</a>
+        <a href="#contact" class="btn-secondary">Get in Touch</a>
+      </div>
+
+        <div class="hero-facts">
+          <div class="fact">
+              <b>100 m</b>
+            <small>from Fløibanen</small>
+          </div>
+          <div class="fact">
+              <b>100+</b>
+            <small>restaurants &amp; shops nearby</small>
+          </div>
+            <div class="fact">
+              <b>1 min</b>
+            <small>walk to Bryggen Wharf</small>
+          </div>
+        </div>
+
+      <div class="trip-wrap">
+          <p>Recommended on</p>
+        <div class="trip-logo">
+            <span>&#129417;</span>
+          <span class="trip-name">Tripadvisor</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- wave divider at bottom of hero -->
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C200,80 400,0 720,40 C1040,80 1240,10 1440,40 L1440,80 L0,80 Z" fill="#F0EAD6"/>
+      </svg>
+    </div>
+
+</section>
+<!-- ===================== END HERO ===================== -->
+
+
+<!-- ===================== ABOUT SECTION ===================== -->
+<section class="about" id="about">
+    <div class="container">
+      <h2>Welcome to Our Boutique Hotel</h2>
+        <p class="lead-text">A one-of-a-kind stay in the heart of Bergen, Norway.</p>
+
+        <div class="feature-row">
+
+          <div class="feature-box">
+              <div class="feature-icon">&#127968;</div>
+            <h3>Homely Feel</h3>
+            <p>We believe every guest deserves a personal touch. Our team goes above and beyond to make your stay comfortable and memorable from the moment you arrive.</p>
+              <a href="#about" class="read-link">Learn more &rarr;</a>
+          </div>
+
+            <div class="feature-box">
+            <div class="feature-icon">&#127869;</div>
+              <h3>Local Perks</h3>
+              <p>Enjoy exclusive discounts at top Bergen restaurants and free access to the nearby Vikinghallen fitness center. Ask our staff for insider tips on the best local spots.</p>
+            <a href="#dining" class="read-link">See dining options &rarr;</a>
+          </div>
+
+          <div class="feature-box">
+              <div class="feature-icon">&#128663;</div>
+            <h3>Easy Getting Around</h3>
+              <p>Airport buses stop right at Bryggen, just minutes away. Rosenkrantz parking is right around the corner, and the Fløyen Funicular is just a short stroll from the front door.</p>
+          </div>
+
+      </div>
+    </div>
+
+    <!-- diagonal divider bottom of about -->
+    <div class="diagonal-divider">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="0,0 1440,60 1440,60 0,60" fill="#FAF7F0"/>
+      </svg>
+    </div>
+
+</section>
+<!-- ===================== END ABOUT ===================== -->
+
+
+<!-- ===================== ROOMS SECTION ===================== -->
+<section class="rooms" id="rooms">
+  <div class="container">
+      <h2>Our Rooms</h2>
+    <p class="lead-text">Comfortable, stylish rooms for every kind of traveller.</p>
+
+      <div class="room-row">
+
+          <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80" alt="Standard Room">
+              <div class="room-info">
+                <h3>Standard Room</h3>
+                <p>A cozy and comfortable room with everything you need for a great night's sleep. Perfect for solo travellers or short stays.</p>
+                  <div class="room-footer">
+                  <span class="price">From NOK 990 / night</span>
+                    <a href="#contact" class="btn-small">Book</a>
+                </div>
+              </div>
+          </div>
+
+        <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600&q=80" alt="Superior Room">
+          <div class="room-info">
+              <h3>Superior Room</h3>
+            <p>More space, nicer views, and upgraded amenities. Ideal for couples looking for a special getaway in Bergen city centre.</p>
+              <div class="room-footer">
+                <span class="price">From NOK 1390 / night</span>
+                <a href="#contact" class="btn-small">Book</a>
+              </div>
+          </div>
+        </div>
+
+          <div class="room-card">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80" alt="Suite">
+              <div class="room-info">
+              <h3>Harbour Suite</h3>
+              <p>Our best room. A spacious suite with harbour views, a separate sitting area, and premium furnishings for the ultimate Bergen experience.</p>
+                <div class="room-footer">
+                    <span class="price">From NOK 2190 / night</span>
+                  <a href="#contact" class="btn-small">Book</a>
+              </div>
+            </div>
+        </div>
+
+      </div>
+  </div>
+
+  <!-- wave divider bottom of rooms -->
+  <div class="wave-divider-dark">
+    <svg viewBox="0 0 1440 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,20 C360,70 1080,0 1440,35 L1440,70 L0,70 Z" fill="#181818"/>
+    </svg>
+  </div>
+
+</section>
+<!-- ===================== END ROOMS ===================== -->
+
+
+<!-- ===================== GALLERY SECTION ===================== -->
+<section class="gallery" id="dining">
+    <div class="gallery-grid">
+      <div class="g-item"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80" alt="Hotel building"></div>
+        <div class="g-item"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80" alt="Hotel room"></div>
+      <div class="g-item"><img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=600&q=80" alt="Bergen city"></div>
+        <div class="g-item"><img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600&q=80" alt="Bedroom"></div>
+      <div class="g-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Restaurant"></div>
+        <div class="g-item"><img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?w=600&q=80" alt="Breakfast"></div>
+    </div>
+
+    <!-- wave from dark gallery into cream location section -->
+    <div class="wave-divider-cream">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,35 C400,0 900,70 1440,20 L1440,70 L0,70 Z" fill="#F0EAD6"/>
+      </svg>
+    </div>
+
+</section>
+<!-- ===================== END GALLERY ===================== -->
+
+
+<!-- ===================== LOCATION / MAP ===================== -->
+<section class="location" id="contact">
+    <div class="container">
+      <h2>Find Us in Bergen</h2>
+        <p class="lead-text">Centrally located, easy to reach from everywhere.</p>
+    </div>
+
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121055.00726909895!2d73.84924159999998!3d18.53030400000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c079ae9682c7%3A0x641627f2b9e5d2e1!2sITpreneur%20Institute%20Pune!5e0!3m2!1sen!2sin!4v1783279052063!5m2!1sen!2sin" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</section>
+<!-- ===================== END LOCATION ===================== -->
+
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-grid">
+
+        <div class="f-col">
+          <h3 class="footer-logo-text">Bergen Harbour Hotel</h3>
+          <p>A boutique hotel in the heart of Bergen. Your home away from home in Norway.</p>
+      </div>
+
+      <div class="f-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">The Hotel</a></li>
+              <li><a href="#rooms">Our Rooms</a></li>
+            <li><a href="#dining">Dining</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+      </div>
+
+        <div class="f-col">
+          <h4>Contact</h4>
+            <p>&#128205; Bryggen 1, 5003 Bergen, Norway</p>
+          <p>&#128222; +47 55 00 00 00</p>
+          <p>&#9993;&#65039; hello@harbourhotel.no</p>
+      </div>
+
+    </div>
+  <p class="copy">&copy; 2024 Harbour Hotel Bergen &mdash; All rights reserved.</p>
+</footer>
+
+
+
+
+
+</body>
+</html>
